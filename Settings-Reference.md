@@ -91,6 +91,7 @@ If the setting is a toggle, you can use either `set <setting>` or `set no<settin
 * `autoindent` - toggle
 * `expandtab` - toggle
 * `number` - toggle
+* `relativenumber` - toggle
 * `nrformats` - string
 * `shiftwidth` - number
 * `tabstop` - number
